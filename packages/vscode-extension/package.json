@@ -83,7 +83,7 @@
     "@vscode/test-electron": "^3.1.0",
     "esbuild": "^0.25.10",
     "eslint": "^9.39.1",
-    "glob": "^11.1.0",
+    "glob": "^14.0.8",
     "mocha": "^11.7.5",
     "typescript": "^5.4.5",
     "typescript-eslint": "^8.45.0"
@@ -92,8 +92,10 @@
     "@vscode/vsce": "^4.0.0"
   },
   "overrides": {
+    "minimatch@^9 || ^10": "^11.0.8",
     "mocha": {
       "diff": "^8.0.3",
+      "glob": "$glob",
       "serialize-javascript": "^7.0.5"
     }
   }
