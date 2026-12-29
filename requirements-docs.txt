@@ -1,7 +1,7 @@
 mkdocs==1.6.1
-mkdocs-material==9.7.7
-pymdown-extensions==12.3
-pygments==2.21.0
+mkdocs-material==9.8.3
+pymdown-extensions==14.0.1
+pygments==2.21.1
 mike==2.2.0
 mkdocs-simple-hooks==0.1.5
 mkdocs-git-revision-date-plugin==0.3.2
